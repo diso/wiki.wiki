@@ -2,7 +2,7 @@
 
 Diso is an initiative to facilitate the creation of open, non-proprietary and interoperable building blocks for the decentralized social web. Some of us are now brainstorming DiSo2.
 
-# Main concepts
+## Main concepts
 * Identity & Profile
 * Discovery
 * Authorization
@@ -12,7 +12,6 @@ Diso is an initiative to facilitate the creation of open, non-proprietary and in
 * User Stories 
 
 ## DiSo Technologies
-
 * OpenID
 * XRDS-Simple
 * OAuth
@@ -20,11 +19,9 @@ Diso is an initiative to facilitate the creation of open, non-proprietary and in
 * Activity Streams and ATOM Media
 
 ## Advocacy
-
 * Position Papers
 * Demand OpenID (source code)
 
 
 ## Contributors and co-founders
-
 Chris Messina, Steve Ivy, Will Norris, Stephen Paul Weber, Tantek Çelik
