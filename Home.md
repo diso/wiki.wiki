@@ -24,4 +24,4 @@ Diso is an initiative to facilitate the creation of open, non-proprietary and in
 
 
 ## Contributors and co-founders
-Chris Messina, Steve Ivy, Will Norris, Stephen Paul Weber, Tantek Çelik
+[Chris Messina](http://chrismessina.me), [Steve Ivy](http://monkinetic.com), [Will Norris](https://willnorris.com), [Stephen Paul Weber](https://singpolyma.net), [Tantek Çelik](http://tantek.com)
