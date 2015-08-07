@@ -12,9 +12,9 @@ Diso is an initiative to facilitate the creation of open, non-proprietary and in
 * [[User Stories]]
 
 ## DiSo Technologies
-* OpenID
-* XRDS-Simple
-* OAuth
+* [OpenID](http://openid.net/)
+* [XRDS-Simple](https://de.wikipedia.org/wiki/XRDS#XRDS_Simple)
+* [OAuth](http://oauth.net)
 * Portable Contacts + XFN
 * Activity Streams and ATOM Media
 
