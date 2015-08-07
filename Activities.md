@@ -25,8 +25,8 @@ Additionally, activity aggregators will likely need to address:
 * iiw2008b-session
 
 ## Presentations
-* Activity Streams presented at Facebook in Jan '09 by Chris Messina.
-* Activity Streams presented at the Learn about the Open Stack meetup in Dec '08 by Chris Messina.
+* [Activity Streams](http://www.slideshare.net/factoryjoe/activity-streams-973210) presented at Facebook in Jan '09 by Chris Messina.
+* [Activity Streams](http://www.slideshare.net/factoryjoe/activity-streams-presentation) presented at the Learn about the Open Stack meetup in Dec '08 by Chris Messina.
 
 ## See Also
 * activity-streams-verbs 
