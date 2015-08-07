@@ -19,19 +19,21 @@ Additionally, activity aggregators will likely need to address:
 * **grouped activities** - if multiple actors performed the same activity on the same object, or if one actor performed an activity on multiple objects (eg. uploaded multiple photos), it may be desirable to group these activities together
 
 ## Events
-2009-01-08-activity-streams-meetup
-2008-10-21-activity-streams-meetup
-2008-09-22-activity-streams-meetup
-iiw2008b-session
-Presentations
-Activity Streams presented at Facebook in Jan '09 by Chris Messina.
-Activity Streams presented at the Learn about the Open Stack meetup in Dec '08 by Chris Messina.
-See Also
-activity-streams-verbs 
-activity-streams-objects
-activity-streams-examples
-Other kinds of Actions
-http://microformats.org/wiki/activity-streams
-http://microformats.org/wiki/activity-verb-examples
-http://microformats.org/wiki/activity-verb-brainstorming
-future homepage of this effort
+* 2009-01-08-activity-streams-meetup
+* 2008-10-21-activity-streams-meetup
+* 2008-09-22-activity-streams-meetup
+* iiw2008b-session
+
+## Presentations
+* Activity Streams presented at Facebook in Jan '09 by Chris Messina.
+* Activity Streams presented at the Learn about the Open Stack meetup in Dec '08 by Chris Messina.
+
+## See Also
+* activity-streams-verbs 
+* activity-streams-objects
+* activity-streams-examples
+* Other kinds of Actions
+* http://microformats.org/wiki/activity-streams
+* http://microformats.org/wiki/activity-verb-examples
+* http://microformats.org/wiki/activity-verb-brainstorming
+* future homepage of this effort
