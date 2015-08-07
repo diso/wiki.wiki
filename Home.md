@@ -9,7 +9,7 @@ Diso is an initiative to facilitate the creation of open, non-proprietary and in
 * Relationships & Contacts
 * Activities
 * Groups
-* User Stories 
+* [[User Stories]]
 
 ## DiSo Technologies
 * OpenID
