@@ -4,4 +4,4 @@ Related Links:
 * <http://www.hueniverse.com/hueniverse/2008/07/beginners-guide.html>
 * <http://www.hueniverse.com/hueniverse/2008/09/discovery-and-h.html>
 * <http://groups.google.com/group/metadata-discovery>
-* http://xrds-simple.net/ (not available any more)
+* `http://xrds-simple.net/` (not available any more)
