@@ -1,4 +1,5 @@
 This page is a collection of user stories around the idea of a decentralized social networking system. I haven't thought about sharing data across social networks like sending a Tweet to a Facebook user. But I imagine that might be a user story here.
+
 1. As a father of 2 kids, I want to share a photo I took of them at the park with my mom so she can experience the fun we had there.
 1. As a web developer, I want my own website to post articles and get feedback and/or comments from others to expand my knowledge for that topic.
 1. As a Software Engineer, I want my own website to show my career background and skill set to attract potential employers.
