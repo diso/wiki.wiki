@@ -15,8 +15,8 @@ Diso is an initiative to facilitate the creation of open, non-proprietary and in
 * [OpenID](http://openid.net/)
 * [XRDS-Simple](https://de.wikipedia.org/wiki/XRDS#XRDS_Simple)
 * [OAuth](http://oauth.net)
-* Portable Contacts + XFN
-* Activity Streams and ATOM Media
+* [Portable Contacts](http://portablecontacts.net/) + [XFN](http://gmpg.org/xfn)
+* [Activity Streams](http://activitystrea.ms/) and [ATOM Media](https://github.com/apparentlymart/atom-media-specs)
 
 ## Advocacy
 * Position Papers
