@@ -4,7 +4,7 @@ Diso is an initiative to facilitate the creation of open, non-proprietary and in
 
 ## Main concepts
 * Identity & Profile
-* [Discovery]
+* [[Discovery]]
 * Authorization
 * Relationships & Contacts
 * Activities
