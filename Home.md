@@ -20,7 +20,7 @@ Diso is an initiative to facilitate the creation of open, non-proprietary and in
 
 ## Advocacy
 * Position Papers
-* Demand OpenID (source code)
+* [Demand OpenID](http://demand.openid.net/) (source code)
 
 
 ## Contributors and co-founders
